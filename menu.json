@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Espresso Solo",
+    "description": "A single shot of rich, bold espresso.",
+    "price": 2.50,
+    "tags": ["strong", "hot", "dairy-free", "sugar-free"],
+    "allergens": []
+  },
+  {
+    "name": "Oat Milk Honey Latte",
+    "description": "Creamy steamed oat milk with espresso and a touch of honey.",
+    "price": 5.00,
+    "tags": ["sweet", "hot", "dairy-free"],
+    "allergens": []
+  },
+  {
+    "name": "Cold Brew Coffee",
+    "description": "Smooth, slow-steeped cold brew served over ice.",
+    "price": 4.00,
+    "tags": ["strong", "cold", "dairy-free", "sugar-free"],
+    "allergens": []
+  },
+  {
+    "name": "Seasonal Pumpkin Latte",
+    "description": "Spiced pumpkin sauce, espresso, steamed milk, and whipped cream.",
+    "price": 5.50,
+    "tags": ["sweet", "hot", "seasonal"],
+    "allergens": ["dairy"]
+  },
+  {
+    "name": "Vegan Blueberry Muffin",
+    "description": "Soft pastry packed with blueberries, entirely plant-based.",
+    "price": 3.75,
+    "tags": ["bakery", "sweet", "dairy-free", "vegan"],
+    "allergens": ["wheat"]
+  }
+]
